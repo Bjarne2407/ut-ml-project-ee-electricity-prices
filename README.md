@@ -13,18 +13,12 @@ Team: Alexandru Savu, Miko Fraikin, Valentin Huth, Bjarne Lass
 All code runs in Google Colab. The repo is only for syncing and for keeping
 the notebooks and data in one place. Nothing needs to be installed locally.
 
-- Open a notebook in Colab via File > Open notebook
-- - Save changes back via File > Save a copy in GitHub.
-- Raw data goes to `data/raw/. Cleaned data goes to `data/processed/`.
+- Open a notebook in Colab via File > Open notebook > GitHub.
+- Save changes back via File > Save a copy in GitHub.
+- Raw data in `data/raw/` is never changed. Cleaned data goes to
+  `data/processed/`.
 - Colab sessions are temporary. If a notebook creates a file we need later,
   download it and add it to the repo.
-
-### Access to the private repo from Colab
-
-Each of us makes a fine-grained GitHub token with read access to this repo
-only and stores it in Colab under Secrets as `GITHUB_TOKEN`. The first cell of
-every notebook clones the repo with it. Never paste the token into a notebook
-or into chat.
 
 ## Structure
 
@@ -40,7 +34,7 @@ docs/             project plan and other documents
 
 | Notebook                     | Owner  | Status |
 | ---------------------------- | ------ | ------ |
-| `01_fetch_and_explore_raw`   | Bjarne | open   |
+| `01_fetch_and_explore_raw`   | Bjarne | done   |
 | `02_clean`                   | [name] | open   |
 | `03_baseline_and_evaluation` | [name] | open   |
 
@@ -48,11 +42,17 @@ Model notebooks get added when we start them.
 
 ## Data
 
-All sources are free and need no API key.
+All sources are free and need no API key. Files in `data/raw/` are saved
+unchanged, timestamps in UTC.
 
-- Elering: day-ahead prices and system data (consumption, production)
-- Open-Meteo: weather forecasts and actual weather
-- Estonian public holidays (Python `holidays` package)
+| File | Content |
+| --- | --- |
+| `elering_prices_ee/fi/lv/lt.csv` | day-ahead prices, one file per country |
+| `elering_system_real.csv`, `elering_system_plan.csv` | consumption and production, measured and planned |
+| `weather_forecast.csv`, `weather_previous_runs.csv`, `weather_actual.csv` | Open-Meteo weather at six locations |
+| `holidays_ee.csv` | Estonian public holidays (Python `holidays` package) |
+
+What we saw in the raw files is at the end of notebook 01.
 
 ## Ground rules for the forecast
 
