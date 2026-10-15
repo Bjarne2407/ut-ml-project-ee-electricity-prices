@@ -2,7 +2,7 @@
 
 **Project members:** Alexandru Savu, Miko Fraikin, Valentin Huth, Bjarne Lass.
 Bjarne would take the team lead. That means keeping the deadlines and
-running the weekly call, next to a normal task like everyone else.
+running the weekly call.
 
 We split the work by responsibility. The person responsible does most of the
 work in their step, but we help each other, work in pairs when it makes sense
@@ -10,10 +10,10 @@ and look over each other's work.
 
 | Responsible for | Step                                                  |
 | --------------- | ----------------------------------------------------- |
-| [name]          | data cleaning, naive baseline and evaluation function |
-| [name]          | feature set and ridge/lasso                           |
-| [name]          | random forest and gradient boosting                   |
-| [name]          | k-nearest neighbours and neural network               |
+| Miko            | data cleaning, naive baseline and evaluation function |
+| Valentin        | feature set and ridge/lasso                           |
+| Alex            | random forest and gradient boosting                   |
+| Bjarne          | k-nearest neighbours and neural network               |
 
 Once a week we have a short call. We go through what is done, what blocks us
 and what comes next, and we write down a few notes.
