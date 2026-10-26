@@ -27,18 +27,25 @@ notebooks/        one notebook per step or model, numbered
 data/raw/         downloads from the APIs, unchanged
 data/processed/   cleaned dataset
 results/          predictions per model, metrics, figures
-docs/             project plan and other documents
+docs/             project plan, weekly log and other documents
 ```
+
+What each of us did and plans to do is in `docs/weekly.md`, updated at the
+Monday meeting.
 
 ## Notebooks
 
-| Notebook                     | Owner  | Status |
-| ---------------------------- | ------ | ------ |
-| `01_fetch_and_explore_raw`   | Bjarne | done   |
-| `02_clean`                   | [name] | open   |
-| `03_baseline_and_evaluation` | [name] | open   |
-
-Model notebooks get added when we start them.
+| Notebook                     | Owner    | Status                             |
+| ---------------------------- | -------- | ---------------------------------- |
+| `01_fetch_and_explore_raw`   | Bjarne   | done                               |
+| `02_cleaning`                | Miko     | in progress, EE prices done        |
+| `03_baseline_and_evaluation` | Miko     | open                               |
+| `04_features`                | Valentin | open                               |
+| `05_ridge_lasso`             | Valentin | open                               |
+| `06_random_forest`           | Alex     | planning                           |
+| `07_gradient_boosting`       | Alex     | planning                           |
+| `08_knn`                     | Bjarne   | planning                           |
+| `09_neural_network`          | Bjarne   | planning                           |
 
 ## Data
 
