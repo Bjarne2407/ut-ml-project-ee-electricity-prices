@@ -27,7 +27,7 @@ notebooks/        one notebook per step or model, numbered
 data/raw/         downloads from the APIs, unchanged
 data/processed/   cleaned dataset
 feature-sets/     model input tables, one CSV per feature set
-results/          predictions per model, metrics, figures
+results/          validation MAE per notebook and feature set, test/ at the end
 docs/             project plan, weekly log and other documents
 ```
 
@@ -36,17 +36,45 @@ Monday meeting.
 
 ## Notebooks
 
-| Notebook                     | Owner    | Status                                                |
-| ---------------------------- | -------- | ----------------------------------------------------- |
-| `01_fetch_and_explore_raw`   | Bjarne   | done                                                  |
-| `02_cleaning`                | Miko     | done, all sources in `data/processed/`                |
-| `03_feature_sets`            | Valentin | feature set 2 done (`feature-sets/features_set2.csv`) |
-| `04_baseline_and_evaluation` | Miko     | open                                                  |
-| `05_ridge_lasso`             | Valentin | open                                                  |
-| `06_random_forest`           | Alex     | first version on feature set 1                        |
-| `07_gradient_boosting`       | Alex     | first version on feature set 1                        |
-| `08_knn`                     | Bjarne   | first version on feature set 1                        |
-| `09_neural_network`          | Bjarne   | open                                                  |
+| Notebook                     | Owner    | Status                                                                     |
+| ---------------------------- | -------- | -------------------------------------------------------------------------- |
+| `01_fetch_and_explore_raw`   | Bjarne   | done                                                                       |
+| `02_cleaning`                | Miko     | done, all sources in `data/processed/`                                     |
+| `03_feature_sets`            | Valentin | feature sets 1 and 2 done (`feature-sets/`), set 3 with weather data next  |
+| `04_baseline_and_evaluation` | Miko     | done: naive baseline, three validation folds, shared `evaluate` function   |
+| `05_ridge_lasso`             | Valentin | first version on feature set 1                                             |
+| `06_random_forest`           | Alex     | first version on feature set 1, tuned                                      |
+| `07_gradient_boosting`       | Alex     | first version on feature set 1, tuned                                      |
+| `08_knn`                     | Bjarne   | first version on feature set 1                                             |
+| `09_neural_network`          | Bjarne   | first version on feature set 1                                             |
+
+## Saving results
+
+Every model is evaluated with the shared `evaluate` function from
+`04_baseline_and_evaluation`. Copy its helper cells into your notebook as
+described in its section 7. That way every result comes from the same three
+validation folds (2023, 2024, 2025) and the same rows.
+
+- **One CSV per notebook and feature set** in `results/`, named
+  `<notebook>_set<N>.csv`, e.g. `results/09_neural_network_set2.csv`.
+- **Columns:** `model, feature_set, fold, d1, d2, d3, mean`, which is the
+  output of `evaluate` plus the feature set. One row per model variant and
+  fold, so every variant you tried is in the file, not only the best one.
+- At the end of the notebook:
+
+  ```python
+  results = pd.concat([baseline_results, mlp_results, dropout_results])
+  results.insert(1, "feature_set", 2)
+  results.to_csv("results/09_neural_network_set2.csv", index=False)
+  ```
+
+  Then download the file and upload it to `results/` on GitHub, like any
+  other file a Colab notebook creates.
+- Rerunning a notebook overwrites its file. Never edit a results file by
+  hand. The numbers in `docs/weekly.md` and on the slides come from these
+  files.
+- **Test results are separate.** The single final run on the 2026 test data
+  goes to `results/test/`. Until then, nothing in `results/` touches 2026.
 
 ## Data
 
