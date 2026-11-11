@@ -40,8 +40,8 @@ Monday meeting.
 | ---------------------------- | -------- | ----------------------------------------------------- |
 | `01_fetch_and_explore_raw`   | Bjarne   | done                                                  |
 | `02_cleaning`                | Miko     | done, all sources in `data/processed/`                |
-| `03_baseline_and_evaluation` | Miko     | open                                                  |
-| `03_feature_sets`            | Valentin | feature set 1 done (`feature-sets/features_set1.csv`) |
+| `03_feature_sets`            | Valentin | feature set 2 done (`feature-sets/features_set2.csv`) |
+| `04_baseline_and_evaluation` | Miko     | open                                                  |
 | `05_ridge_lasso`             | Valentin | open                                                  |
 | `06_random_forest`           | Alex     | first version on feature set 1                        |
 | `07_gradient_boosting`       | Alex     | first version on feature set 1                        |
