@@ -9,17 +9,65 @@ We meet every Monday, each meeting closes one week and opens the next:
 
 Original plan: [project-plan.md](project-plan.md). Newest week first.
 
+## Nov 11 – Nov 17
+
+Meeting on Wed 11.11, 11:00–11:45. Intermediate presentation on Tue 17.11.
+Main focus this week: the slides.
+
+| Member   | Planned                                                                                                                                       | Done |
+| -------- | --------------------------------------------------------------------------------------------------------------------------------------------- | ---- |
+| Alex     | rename `06_random_forest .ipynb` to `06_random_forest.ipynb`; slides for his part; start improving RF and GB and running them on feature set 2 |      |
+| Bjarne   | slides for his part; start improving kNN and MLP and running them on feature set 2                                                            |      |
+| Miko     | slides for his part; look for more data, above all a longer history of weather forecasts                                                      |      |
+| Valentin | slides for his part; feature set 3 with weather data                                                                                          |      |
+
+Results so far, feature set 1, validation year 2025 (trained on 2021–2024).
+MAE in €/MWh per forecast day, lower is better. For us, not for the
+intermediate slides.
+
+| Model                         | Notebook                | Day 1 | Day 2 | Day 3 | Mean |
+| ----------------------------- | ----------------------- | ----- | ----- | ----- | ---- |
+| Naive baseline                | all                     | 45.0  | 52.7  | 56.3  | 51.3 |
+| Ridge, alpha 100              | `05_ridge_lasso`        |       |       |       | 43.5 |
+| kNN, distance-weighted, k=40  | `08_knn`                | 41.4  | 45.3  | 46.8  | 44.5 |
+| Random forest, tuned          | `06_random_forest`      | 39.7  | 47.2  | 48.7  | 45.2 |
+| Gradient boosting, tuned      | `07_gradient_boosting`  | 36.2  | 44.0  | 46.5  | 42.2 |
+| MLP 128-128                   | `09_neural_network`     | 36.3  | 44.2  | 46.9  | 42.5 |
+
+Ridge only reports one MAE over all 72 hours, on a split with two extra
+validation days, so it is not fully comparable yet. Alex's mean over three
+folds (2023–2025): baseline 46.8, RF 41.2, GB 38.0. Once every model uses
+the shared evaluation from `04_baseline_and_evaluation`, all numbers come
+from the same three folds.
+
+Decisions:
+
+- **Intermediate presentation without result numbers.** We give an overview
+  of the project and our work: first models trained on feature set 1, test
+  data not touched yet. Next: run the models on new feature sets (neighbour
+  prices, weather), improve them on the training data, then one final run on
+  the test data. Numbers come in the final presentation.
+- **Test set is used once, at the end**, after the models are improved.
+- **Feature set 3 adds weather data.** Weather forecasts only start in
+  2024–2025, so this set has fewer rows. We compare a smaller data set with
+  more features against a larger one with fewer features.
+- **Shared evaluation:** `04_baseline_and_evaluation` (Miko). Model notebooks
+  copy its helper cells, as described in its section 7.
+- Done since the last meeting: feature set 2 column names fixed and
+  `09_ridge_lasso` renamed to `05_ridge_lasso` (Valentin), evaluation
+  notebook `04_baseline_and_evaluation` (Miko).
+
 ## Nov 3 – Nov 9
 
 Milestone of 08.11 from the plan: first versions of all models and a first
 comparison. Intermediate presentation on Tue 17.11.
 
-| Member   | Planned                                                                                                      | Done |
-| -------- | ------------------------------------------------------------------------------------------------------------ | ---- |
-| Alex     | push `06_random_forest` and `07_gradient_boosting`, validation MAE per day, first look at feature importance |      |
-| Bjarne   | first neural network (`09_neural_network`) on feature set 1 and first look on feature importance             |      |
-| Miko     | naive baseline and evaluation function with fixed validation folds (`03_baseline_and_evaluation`)            |      |
-| Valentin | build a second feature set and run ridge/lasso (`05_ridge_lasso`)                                            |      |
+| Member   | Planned                                                                                                      | Done                                                                                                                           |
+| -------- | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| Alex     | push `06_random_forest` and `07_gradient_boosting`, validation MAE per day, first look at feature importance | both pushed on feature set 1, tuned, permutation importance. Mean MAE over 3 folds: RF 41.2, GB 38.0, baseline 46.8            |
+| Bjarne   | first neural network (`09_neural_network`) on feature set 1 and first look on feature importance             | first MLP on feature set 1, validation 2025: 36.3 / 44.2 / 46.9 (baseline 45.0 / 52.7 / 56.3). Feature importance not done yet |
+| Miko     | naive baseline and evaluation function with fixed validation folds (`03_baseline_and_evaluation`)            |                                                                                                                                |
+| Valentin | build a second feature set and run ridge/lasso (`05_ridge_lasso`)                                            | feature set 2 (set 1 + FI, LV, LT prices of day d); ridge/lasso on feature set 1, best ridge MAE 43.5                          |
 
 Decisions:
 
