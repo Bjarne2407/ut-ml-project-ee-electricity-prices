@@ -4,6 +4,8 @@ Plan (agreed 11.11, not shown on slides)
 Tue 17.11, Dima's Tuesday slot. 5 minutes, all four of us present and answer
 questions together.
 
+https://docs.google.com/presentation/d/1SlHFqIgRuQ_UNTZOC2q_Js8oCAVRewI7gJZ1PsX9iYY/edit?usp=sharing
+
 Four parts, one per person. Everyone decides how many slides their part
 needs. The time per part is the limit:
 
