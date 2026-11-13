@@ -45,6 +45,8 @@ Intermediate presentation · 17.11
 
 **Team:** Alexandru Savu, Miko Fraikin, Valentin Huth, Bjarne Lass.
 
+https://docs.google.com/presentation/d/1SlHFqIgRuQ_UNTZOC2q_Js8oCAVRewI7gJZ1PsX9iYY/edit?usp=sharing
+
 <!-- Part 1 | Presenter: Bjarne | Time: 0:15 | Cumulative: 0:15
 Points to cover:
 - Own project, no project owner. Approved by Taavi (practice group 5) on 01.10.
