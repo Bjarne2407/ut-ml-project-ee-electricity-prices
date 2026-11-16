@@ -155,10 +155,9 @@ If asked:
 
 ## Models so far (0:30)
 
-- Five model families, first versions on feature set 1: ridge and lasso,
-  k-nearest neighbours, random forest, gradient boosting, neural network.
-- All run end to end and are compared with the baseline on validation data.
-- No numbers yet. The test data is untouched and used once at the end.
+- “On the data so far we have run five models: ridge and lasso, k-nearest neighbours, random forest and gradient boosting, as well as a neural network with two hidden layers.”
+- “We ran them on the first feature set and compared results with the baseline.”
+- “Data points from 2026 were labeled in the feature sets to make sure we don’t leak test data when running our models. We will only be doing our final run on this data.”
 
 ## Next steps before the final presentation (0:40)
 
@@ -170,9 +169,6 @@ If asked:
 | All models on the shared evaluation         | everyone     | [Date]       |
 | Final run on the test data                  | everyone     | before 15.12 |
 
-- Planned outcome from the project plan: which features help, which model
-  holds up best from day 1 to day 3, and whether the models trained on past
-  years predict 2026 well enough to be useful.
-- If time is left: combine the models, and estimate how much someone saves by
-  charging an electric car on the cheapest day of a three-day window.
+- “Going forward, using new feature sets, we want to determine which features are most useful, find the model that holds up best throughout the three days, and see if we can predict 2026 data well enough for the models to be useful.” 
+- “If we have enough time left until our December 15th presentation, we will also combine models and try to estimate how much money someone can save by charging an electric car on the cheapest day of the three-day window.”
 - Final presentation on Tue 15.12.
