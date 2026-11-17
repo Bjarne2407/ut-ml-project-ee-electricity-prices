@@ -60,8 +60,7 @@ Checklist:
 - Point at the boxes: "We predict the next three days, 24 hourly prices each,
   so 72 prices in euros per megawatt hour."
 - "The day 1 prices get published about an hour later. Days 2 and 3 nobody
-  knows yet, so that's where a forecast really helps." Cut this first if over
-  time, the timeline shows it.
+  knows yet, so that's where a forecast really helps."
 - "Why it matters: prices change a lot from hour to hour, so knowing them
   early helps to plan when to use electricity."
 
