@@ -111,26 +111,42 @@ If asked:
 
 ## Progress so far (0:35)
 
-- Raw data fetched and cleaned to hourly values (notebooks 01, 02).
-- Feature set 1: one row per day, the 24 prices of the last known day plus
-  weekday and holiday flags, as targets the 72 prices of the next three days.
-- Feature set 2: set 1 plus the prices of Finland, Latvia and Lithuania.
-- Shared baseline and evaluation for all models (notebook 04).
-- Figure idea: one row of the feature set, 24 prices in, 72 prices out.
+- "Here's what we've built so far. We fetched the raw data and cleaned it
+  into one hourly price series."
+- Point at the figure: "From that I built our feature sets. Each row is one
+  day. On the left are the 24 hourly prices of the last day we know at
+  12:00, plus weekday and holiday flags. On the right are the 72 prices we
+  want to predict for the next three days. That's feature set 1."
+- "Feature set 2 adds the same 24 prices for Finland, Latvia and Lithuania,
+  because the markets are coupled." Cut "because the markets are coupled"
+  first if over time.
+- "And all models use one shared baseline and evaluation, so we compare
+  them the same way." Cut "so we compare them the same way" if over time.
 
 ## Blockers and problems (0:25)
 
-Pick one or two:
+- "Our biggest problem is weather. It affects prices a lot, but forecasts
+  for two to three days ahead only exist from about March 2024."
+- "So feature set 3 with weather has far fewer rows, and we'll test whether
+  more features beat more data. Miko is looking for a longer weather
+  history."
+- Lead into part 4: "Alex now shows you the models we trained on this data."
 
-- Weather forecasts for 2-3 days ahead only exist from about March 2024.
-  Feature set 3 with weather therefore has fewer rows. We compare a smaller
-  data set with more features against a larger one with fewer features.
-  Miko looks for a longer weather history.
-- Messy recent data: 15-minute prices since 01.10.2025, duplicates and gaps
-  in the grid data, clock-change days.
-- Very different price levels: 2022 energy crisis, spikes up to
-  4,000 EUR/MWh, negative prices.
-- Lead into part 4: the models we trained on this data.
+If asked:
+
+- **Can the model see the future?** No. A feature only uses what's known at
+  12:00 the day before, and train and test are split by date, so no target
+  day is in both.
+- **Why only complete days?** Clock-change days have 23 or 25 hours and
+  don't fit 24 columns, so we drop them.
+- **Why the neighbour countries?** Estonia, Finland, Latvia and Lithuania
+  are coupled in the same day-ahead auction, so their prices move together.
+- **Why not more weather data?** Archived forecasts for 2–3 days ahead only
+  go back to about March 2024. Using measured weather instead would be
+  leakage, because at 12:00 we only have the forecast.
+- **What about the messy data?** 15-minute prices since 01.10.2025 are
+  averaged to hourly, duplicates and gaps in the grid data are cleaned in
+  notebook 02.
 
 ---
 
@@ -138,10 +154,9 @@ Pick one or two:
 
 ## Models so far (0:30)
 
-- Five model families, first versions on feature set 1: ridge and lasso,
-  k-nearest neighbours, random forest, gradient boosting, neural network.
-- All run end to end and are compared with the baseline on validation data.
-- No numbers yet. The test data is untouched and used once at the end.
+- “On the data so far we have run five models: ridge and lasso, k-nearest neighbours, random forest and gradient boosting, as well as a neural network with two hidden layers.”
+- “We ran them on the first feature set and compared results with the baseline.”
+- “Data points from 2026 were labeled in the feature sets to make sure we don’t leak test data when running our models. We will only be doing our final run on this data.”
 
 ## Next steps before the final presentation (0:40)
 
@@ -153,9 +168,6 @@ Pick one or two:
 | All models on the shared evaluation         | everyone     | [Date]       |
 | Final run on the test data                  | everyone     | before 15.12 |
 
-- Planned outcome from the project plan: which features help, which model
-  holds up best from day 1 to day 3, and whether the models trained on past
-  years predict 2026 well enough to be useful.
-- If time is left: combine the models, and estimate how much someone saves by
-  charging an electric car on the cheapest day of a three-day window.
+- “Going forward, using new feature sets, we want to determine which features are most useful, find the model that holds up best throughout the three days, and see if we can predict 2026 data well enough for the models to be useful.” 
+- “If we have enough time left until our December 15th presentation, we will also combine models and try to estimate how much money someone can save by charging an electric car on the cheapest day of the three-day window.”
 - Final presentation on Tue 15.12.
