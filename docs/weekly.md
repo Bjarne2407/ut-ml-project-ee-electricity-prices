@@ -9,6 +9,45 @@ We meet every Monday, each meeting closes one week and opens the next:
 
 Original plan: [project-plan.md](project-plan.md). Newest week first.
 
+## Dec 2 – Dec 8
+
+Meeting on Wed 02.12. Final presentation on Tue 15.12, so two weeks left.
+Proposal for the plan, to agree at the meeting.
+
+| Member   | Planned                                                                                                     | Done |
+| -------- | ----------------------------------------------------------------------------------------------------------- | ---- |
+| Miko     | weather forecasts for 2021–2026 (requirements below); shared test-run function                              |      |
+| Valentin | drop current set 3; new set 3 = set 2 + grid data. With Miko's data: set 4 = set 2 + weather, set 5 = set 3 + weather |      |
+| Alex     | improve RF and GB, polish notebooks, run them on the new sets                                               |      |
+| Bjarne   | improve kNN and MLP, polish notebooks, run them on the new sets                                             |      |
+
+Timeline:
+
+| Date              | What                                                                       |
+| ----------------- | -------------------------------------------------------------------------- |
+| Wed 02.12         | meeting                                                                    |
+| 02.12 – 08.12     | weather data, test-run function, new feature sets, model work              |
+| Wed 09.12         | meeting: freeze models, plan the slides                                    |
+| 09.12 – 14.12     | test run on 2026 with Miko's function (Valentin, Alex, Bjarne), slides     |
+| Tue 15.12 morning | final run-through                                                          |
+| Tue 15.12         | final presentation                                                         |
+
+Weather data needs to be:
+
+- forecasts, not measured weather, covering at least 2022 to the end of our
+  test period (11.10.2026), so all validation years and the test run work
+- public and free
+- issued before 12:00 CET on D-1 (no leakage), one source for the whole period
+
+One option: GFS forecast archive at dynamical.org
+(<https://dynamical.org/catalog/noaa-gfs-forecast/>), from May 2021 until
+today, use the 00 UTC run of D-1.
+
+To decide on 02.12:
+
+- what we drop for 15.12: stacking, research questions 2 and 3
+- fallback if the weather data is not ready by 06.12
+
 ## Nov 11 – Nov 17
 
 Meeting on Wed 11.11, 11:00–11:45. Intermediate presentation on Tue 17.11.
