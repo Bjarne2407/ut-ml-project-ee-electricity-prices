@@ -40,13 +40,24 @@ Monday meeting.
 | ---------------------------- | -------- | -------------------------------------------------------------------------- |
 | `01_fetch_and_explore_raw`   | Bjarne   | done                                                                       |
 | `02_cleaning`                | Miko     | done, all sources in `data/processed/`                                     |
-| `03_feature_sets`            | Valentin | feature sets 1 and 2 done (`feature-sets/`), set 3 with weather data next  |
+| `03_feature_sets`            | Valentin | feature sets 1-4 done  |
 | `04_baseline_and_evaluation` | Miko     | done: naive baseline, three validation folds, shared `evaluate` function   |
 | `05_ridge_lasso`             | Valentin | first version on feature set 1                                             |
 | `06_random_forest`           | Alex     | first version on feature set 1, tuned                                      |
 | `07_gradient_boosting`       | Alex     | first version on feature set 1, tuned                                      |
 | `08_knn`                     | Bjarne   | first version on feature set 1                                             |
 | `09_neural_network`          | Bjarne   | first version on feature set 1                                             |
+
+## Feature Sets
+
+| Number | Content | Status |
+| --- | --- | --- |
+| 1 | Estonian prices of day d + weekday and holiday flags| Done |
+| 2 | 1 + Finnish, Latvian and Lithuanian prices | Done |
+| 3 | 2 + weather forecasts, only from 03/2024 | Done |
+| 4 | 2 + Elering grid plan of day d (consumption, production, renewables, solar forecast, balance) | Done |
+| 5 | 2 + updated weather data | in planning |
+| 6 | 4 + updated weather data | in planning |
 
 ## Saving results
 
