@@ -1,0 +1,265 @@
+{
+  "complete": true,
+  "created_utc": "2026-12-03T01:46:21.192603+00:00",
+  "source": "https://dynamical.org/catalog/noaa-gfs-forecast/",
+  "source_snapshot_id": "N3VGZWVJJ1AKY0BD2A10",
+  "license": "CC BY 4.0",
+  "attribution": "NOAA GFS from dynamical.org",
+  "source_config": {
+    "dataset": "noaa-gfs-forecast",
+    "market_timezone": "Europe/Berlin",
+    "first_forecast_date": "2021-05-02",
+    "last_forecast_date": "2026-10-09",
+    "last_target_date": "2026-10-11",
+    "locations": {
+      "tallinn": [
+        59.44,
+        24.75
+      ],
+      "tartu": [
+        58.38,
+        26.72
+      ],
+      "parnu": [
+        58.55,
+        24.7
+      ],
+      "ida_viru": [
+        59.37,
+        27.77
+      ],
+      "helsinki": [
+        60.17,
+        24.94
+      ],
+      "vaasa": [
+        63.1,
+        21.62
+      ]
+    },
+    "variables": [
+      "temperature_2m",
+      "wind_u_10m",
+      "wind_v_10m",
+      "wind_u_100m",
+      "wind_v_100m",
+      "total_cloud_cover_atmosphere",
+      "downward_short_wave_radiation_flux_surface"
+    ],
+    "fallback_offsets_hours": [
+      0,
+      6,
+      12,
+      18,
+      24
+    ]
+  },
+  "source_variable_attributes": {
+    "temperature_2m": {
+      "long_name": "2 metre temperature",
+      "short_name": "2t",
+      "standard_name": "air_temperature",
+      "units": "degree_Celsius",
+      "step_type": "instant"
+    },
+    "wind_u_10m": {
+      "long_name": "10 metre U wind component",
+      "short_name": "10u",
+      "standard_name": "eastward_wind",
+      "units": "m s-1",
+      "step_type": "instant"
+    },
+    "wind_v_10m": {
+      "long_name": "10 metre V wind component",
+      "short_name": "10v",
+      "standard_name": "northward_wind",
+      "units": "m s-1",
+      "step_type": "instant"
+    },
+    "wind_u_100m": {
+      "long_name": "100 metre U wind component",
+      "short_name": "100u",
+      "standard_name": "eastward_wind",
+      "units": "m s-1",
+      "step_type": "instant"
+    },
+    "wind_v_100m": {
+      "long_name": "100 metre V wind component",
+      "short_name": "100v",
+      "standard_name": "northward_wind",
+      "units": "m s-1",
+      "step_type": "instant"
+    },
+    "total_cloud_cover_atmosphere": {
+      "long_name": "Total cloud cover",
+      "short_name": "tcc",
+      "standard_name": "cloud_area_fraction",
+      "units": "percent",
+      "comment": "Average over the previous 1-6 hours, reset every 6-hour forecast step (00Z, 06Z, 12Z, 18Z).",
+      "step_type": "avg"
+    },
+    "downward_short_wave_radiation_flux_surface": {
+      "long_name": "Surface downward short-wave radiation flux",
+      "short_name": "sdswrf",
+      "standard_name": "surface_downwelling_shortwave_flux_in_air",
+      "units": "W m-2",
+      "comment": "Average over the previous 1-6 hours, reset every 6-hour forecast step (00Z, 06Z, 12Z, 18Z).",
+      "step_type": "avg"
+    }
+  },
+  "publication_assumption": "00 UTC GFS normally published before noon on D-1; no per-run historical release timestamps.",
+  "python": "3.12.16 (main, Dec  1 2026, 15:46:38) [Clang 23.1.3 ]",
+  "packages": {
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  },
+  "input_sha256": {
+    "weather_gfs_metadata.json": "530687f8750a635f4c9757f67684443b1d31535f8e6c877fbcb03f974bbe278c",
+    "weather_gfs_runs.csv": "dba3a695a67aa0932800bfd0039264a982899ad821c1e21ff1369b1686acab23",
+    "weather_gfs_2021.csv": "7cfc336157b04f21658b229a818303632f2dc200fd198e05bd00ac0a4e2bdbdb",
+    "weather_gfs_2022.csv": "be72bc795539e9ac014635be5531874d0474eb5e4ebfc62da18de7ac4771ab78",
+    "weather_gfs_2023.csv": "4f960a8453c7229aa7e3e5726ce05779135227f94feddaa5c889f54c86e71774",
+    "weather_gfs_2024.csv": "ae129b1470deba1e32b7e86022bbbf3743a09596c028112c682e1a95e29fe056",
+    "weather_gfs_2025.csv": "f405ea19e9a932104ef180fc1376f5823c41a56e632394d074ee5192df69fe2f",
+    "weather_gfs_2026.csv": "915d2dd86cff6fd6145cf847163cc926aac6d4e5dee3b9e609e86d62672234a7"
+  },
+  "key_columns": [
+    "forecast_date",
+    "location",
+    "time_utc"
+  ],
+  "provenance_columns": [
+    "forecast_date",
+    "location",
+    "init_time_utc",
+    "time_utc",
+    "lead_time_hours"
+  ],
+  "measurement_columns": [
+    "temperature_2m",
+    "wind_speed_10m",
+    "wind_speed_100m",
+    "cloud_cover_interval_mean",
+    "shortwave_radiation_interval_mean"
+  ],
+  "interval_columns": [
+    "source_interval_hours"
+  ],
+  "units": {
+    "temperature_2m": "degree_Celsius",
+    "wind_speed_10m": "km/h",
+    "wind_speed_100m": "km/h",
+    "cloud_cover_interval_mean": "percent",
+    "shortwave_radiation_interval_mean": "W m-2"
+  },
+  "interval_units": {
+    "source_interval_hours": "h"
+  },
+  "wind_speed_formula": "hypot(u, v) * 3.6; m/s to km/h; missing component means missing speed",
+  "interval_definition": {
+    "variables": [
+      "cloud_cover_interval_mean",
+      "shortwave_radiation_interval_mean"
+    ],
+    "hours": "((lead_time_hours - 1) % 6) + 1",
+    "end": "time_utc",
+    "start": "time_utc - source_interval_hours",
+    "values": "unchanged source means, not reconstructed hourly means"
+  },
+  "quality_rules": {
+    "missing": "preserve",
+    "cloud_cover_interval_mean": "suspect outside [0, 100]",
+    "shortwave_radiation_interval_mean": "suspect below 0",
+    "temperature_and_wind": "no fitted outlier bounds",
+    "suspect_values": "retain unchanged",
+    "fallback": "provenance, not suspect"
+  },
+  "normalization": "Not performed; 02b must group by forecast_date/location and use measurement_columns only",
+  "rows": 858384,
+  "forecast_dates": 1987,
+  "missing_values": 0,
+  "suspect_values": 0,
+  "fallback_forecast_dates": 1,
+  "outputs": {
+    "weather_gfs_2021_clean.csv": {
+      "sha256": "a73f2cb3bb4e4aca64c7f26678a7aa0c3a7385bb1aa22cf07b969d7017ca0ed6",
+      "rows": 105426,
+      "bytes": 13806223
+    },
+    "weather_gfs_2021_quality.csv": {
+      "sha256": "d3a4078bfd7a685cf2ad1d49f240b05946c7f4acecaa30f090110d353af8e4d5",
+      "rows": 105426,
+      "bytes": 14900590
+    },
+    "weather_gfs_2022_clean.csv": {
+      "sha256": "4c278e1d49c67ef5cd3848a44dbb66d7817b31111b87218f40ccfa3e34a59f83",
+      "rows": 157680,
+      "bytes": 20725429
+    },
+    "weather_gfs_2022_quality.csv": {
+      "sha256": "d2f7f00b281dfee526287aa823be4bea18a198ca4db6aeb36ad90b58a45e4019",
+      "rows": 157680,
+      "bytes": 22285864
+    },
+    "weather_gfs_2023_clean.csv": {
+      "sha256": "09c81ceeac6b5da5410dc070639bf6b55af9b00d9f245e0241cbb8d1d158d069",
+      "rows": 157680,
+      "bytes": 20726831
+    },
+    "weather_gfs_2023_quality.csv": {
+      "sha256": "be0198aee3987113528d34e7af35b1811db26a9d4629b6fff70875e9891d8b78",
+      "rows": 157680,
+      "bytes": 22285822
+    },
+    "weather_gfs_2024_clean.csv": {
+      "sha256": "368b0abf1216f6c639a9688e03382e97c2268ec27083ac490e054266b0f7424f",
+      "rows": 158112,
+      "bytes": 20748440
+    },
+    "weather_gfs_2024_quality.csv": {
+      "sha256": "0171568259d02bbdf31359d5f2a6f4b7bf0bb2e7c1254d46ddee46c270c2f6d1",
+      "rows": 158112,
+      "bytes": 22346878
+    },
+    "weather_gfs_2025_clean.csv": {
+      "sha256": "7f7cd87235812489637bf656c21a7214f2397f5b9dd73aa8d7a645ce8c07538a",
+      "rows": 157680,
+      "bytes": 20707939
+    },
+    "weather_gfs_2025_quality.csv": {
+      "sha256": "5182a8467a1ddf92e4deee5519628cbf2bcb9a5c43c2fd28be4de1a50eef4d86",
+      "rows": 157680,
+      "bytes": 22285822
+    },
+    "weather_gfs_2026_clean.csv": {
+      "sha256": "2f35a7f4271c997e1de2efe6c04b431a1a162b2f56ffacd00d4b832a9bf29896",
+      "rows": 121806,
+      "bytes": 15963265
+    },
+    "weather_gfs_2026_quality.csv": {
+      "sha256": "182d53e5fef1e48863cb6b3f92a676fee5f2c3ff68d959303cf5273797b6c2d1",
+      "rows": 121806,
+      "bytes": 17215630
+    },
+    "summary.csv": {
+      "sha256": "11f4074d2e959a6a1d54db9f730d06dec523e232d01d9506c54c0dc2c850e8af",
+      "rows": 180,
+      "bytes": 14303
+    },
+    "coverage.csv": {
+      "sha256": "0b00a3fac8531a12d503776af244a2a28f7db9ac449da8d8224c59977ba94adf",
+      "rows": 11922,
+      "bytes": 945918
+    },
+    "reviews.csv": {
+      "sha256": "db67c52ce1d56ba8f38217860e64a6d9d22ae851172081a83690c2c070612000",
+      "rows": 0,
+      "bytes": 77
+    },
+    "year_summary.csv": {
+      "sha256": "d8344d8f2882eebc1b04bb192119900b9eb326bb9d8fa3776b52cbfcee53f97a",
+      "rows": 6,
+      "bytes": 263
+    }
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "config": {
+    "dataset": "noaa-gfs-forecast",
+    "market_timezone": "Europe/Berlin",
+    "first_forecast_date": "2021-05-02",
+    "last_forecast_date": "2026-10-09",
+    "last_target_date": "2026-10-11",
+    "locations": {
+      "tallinn": [
+        59.44,
+        24.75
+      ],
+      "tartu": [
+        58.38,
+        26.72
+      ],
+      "parnu": [
+        58.55,
+        24.7
+      ],
+      "ida_viru": [
+        59.37,
+        27.77
+      ],
+      "helsinki": [
+        60.17,
+        24.94
+      ],
+      "vaasa": [
+        63.1,
+        21.62
+      ]
+    },
+    "variables": [
+      "temperature_2m",
+      "wind_u_10m",
+      "wind_v_10m",
+      "wind_u_100m",
+      "wind_v_100m",
+      "total_cloud_cover_atmosphere",
+      "downward_short_wave_radiation_flux_surface"
+    ],
+    "fallback_offsets_hours": [
+      0,
+      6,
+      12,
+      18,
+      24
+    ]
+  },
+  "snapshot_id": "N3VGZWVJJ1AKY0BD2A10",
+  "source": "https://dynamical.org/catalog/noaa-gfs-forecast/",
+  "attribution": "NOAA GFS from dynamical.org",
+  "license": "CC BY 4.0",
+  "retrieval_started_utc": "2026-12-03T00:34:28.203481+00:00",
+  "packages": {
+    "dynamical-catalog": "1.1.1",
+    "icechunk": "2.4.1",
+    "xarray": "2026.9.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  },
+  "python": "3.12.16 (main, Dec  1 2026, 15:46:38) [Clang 23.1.3 ]",
+  "grid_points": {
+    "tallinn": {
+      "requested_latitude": 59.44,
+      "requested_longitude": 24.75,
+      "latitude": 59.5,
+      "longitude": 24.75
+    },
+    "tartu": {
+      "requested_latitude": 58.38,
+      "requested_longitude": 26.72,
+      "latitude": 58.5,
+      "longitude": 26.75
+    },
+    "parnu": {
+      "requested_latitude": 58.55,
+      "requested_longitude": 24.7,
+      "latitude": 58.5,
+      "longitude": 24.75
+    },
+    "ida_viru": {
+      "requested_latitude": 59.37,
+      "requested_longitude": 27.77,
+      "latitude": 59.25,
+      "longitude": 27.75
+    },
+    "helsinki": {
+      "requested_latitude": 60.17,
+      "requested_longitude": 24.94,
+      "latitude": 60.25,
+      "longitude": 25.0
+    },
+    "vaasa": {
+      "requested_latitude": 63.1,
+      "requested_longitude": 21.62,
+      "latitude": 63.0,
+      "longitude": 21.5
+    }
+  },
+  "variable_attributes": {
+    "temperature_2m": {
+      "long_name": "2 metre temperature",
+      "short_name": "2t",
+      "standard_name": "air_temperature",
+      "units": "degree_Celsius",
+      "step_type": "instant"
+    },
+    "wind_u_10m": {
+      "long_name": "10 metre U wind component",
+      "short_name": "10u",
+      "standard_name": "eastward_wind",
+      "units": "m s-1",
+      "step_type": "instant"
+    },
+    "wind_v_10m": {
+      "long_name": "10 metre V wind component",
+      "short_name": "10v",
+      "standard_name": "northward_wind",
+      "units": "m s-1",
+      "step_type": "instant"
+    },
+    "wind_u_100m": {
+      "long_name": "100 metre U wind component",
+      "short_name": "100u",
+      "standard_name": "eastward_wind",
+      "units": "m s-1",
+      "step_type": "instant"
+    },
+    "wind_v_100m": {
+      "long_name": "100 metre V wind component",
+      "short_name": "100v",
+      "standard_name": "northward_wind",
+      "units": "m s-1",
+      "step_type": "instant"
+    },
+    "total_cloud_cover_atmosphere": {
+      "long_name": "Total cloud cover",
+      "short_name": "tcc",
+      "standard_name": "cloud_area_fraction",
+      "units": "percent",
+      "comment": "Average over the previous 1-6 hours, reset every 6-hour forecast step (00Z, 06Z, 12Z, 18Z).",
+      "step_type": "avg"
+    },
+    "downward_short_wave_radiation_flux_surface": {
+      "long_name": "Surface downward short-wave radiation flux",
+      "short_name": "sdswrf",
+      "standard_name": "surface_downwelling_shortwave_flux_in_air",
+      "units": "W m-2",
+      "comment": "Average over the previous 1-6 hours, reset every 6-hour forecast step (00Z, 06Z, 12Z, 18Z).",
+      "step_type": "avg"
+    }
+  },
+  "publication_assumption": "00 UTC GFS normally published before noon on D-1; no per-run historical release timestamps.",
+  "files": {
+    "weather_gfs_2021.csv": {
+      "sha256": "7cfc336157b04f21658b229a818303632f2dc200fd198e05bd00ac0a4e2bdbdb",
+      "rows": 105426,
+      "forecast_dates": 244,
+      "runs_sha256": "5867f009dd0004cb7e0d5eaeb42cda619785c9048d2c9617f3cb7507e8d3650e",
+      "retrieved_utc": "2026-12-03T00:49:30.025135+00:00"
+    },
+    "weather_gfs_2022.csv": {
+      "sha256": "be72bc795539e9ac014635be5531874d0474eb5e4ebfc62da18de7ac4771ab78",
+      "rows": 157680,
+      "forecast_dates": 365,
+      "runs_sha256": "33e51a4579aa54b25f71d4cd2b8bc9ed09abb0b05def466794c6508484c37ac2",
+      "retrieved_utc": "2026-12-03T00:55:58.046416+00:00"
+    },
+    "weather_gfs_2023.csv": {
+      "sha256": "4f960a8453c7229aa7e3e5726ce05779135227f94feddaa5c889f54c86e71774",
+      "rows": 157680,
+      "forecast_dates": 365,
+      "runs_sha256": "e8ef3e9fc7977c1098107a17f7d4f5c7a1142138fe08f9c15b25a1c9edc42054",
+      "retrieved_utc": "2026-12-03T01:01:55.699924+00:00"
+    },
+    "weather_gfs_2024.csv": {
+      "sha256": "ae129b1470deba1e32b7e86022bbbf3743a09596c028112c682e1a95e29fe056",
+      "rows": 158112,
+      "forecast_dates": 366,
+      "runs_sha256": "fa1a7aee80a3ae573a3a23b17d64babd9434cf27bb2e40b567821d0497145346",
+      "retrieved_utc": "2026-12-03T01:08:11.523473+00:00"
+    },
+    "weather_gfs_2025.csv": {
+      "sha256": "f405ea19e9a932104ef180fc1376f5823c41a56e632394d074ee5192df69fe2f",
+      "rows": 157680,
+      "forecast_dates": 365,
+      "runs_sha256": "0f3a457d92045feb0b1113abccda1c12bff96cad4b1439f171ecfb31cbc21124",
+      "retrieved_utc": "2026-12-03T01:13:56.172239+00:00"
+    },
+    "weather_gfs_2026.csv": {
+      "sha256": "915d2dd86cff6fd6145cf847163cc926aac6d4e5dee3b9e609e86d62672234a7",
+      "rows": 121806,
+      "forecast_dates": 282,
+      "runs_sha256": "1675921244536cc9236bc33f2d56521a5abb7c836892e291a07ad98b939ffc85",
+      "retrieved_utc": "2026-12-03T01:18:14.093493+00:00"
+    }
+  },
+  "complete": true,
+  "runs_sha256": "dba3a695a67aa0932800bfd0039264a982899ad821c1e21ff1369b1686acab23",
+  "completed_utc": "2026-12-03T01:18:14.095026+00:00",
+  "quality_sha256": "cd91bb9a83e27f3fc36ccdc4d3bb5fc94a57770d95bf74dc9f287d3f3defabfd"
+}
