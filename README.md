@@ -59,7 +59,7 @@ Monday meeting.
 | 2 | 1 + Finnish, Latvian and Lithuanian prices | Done |
 | 3 | 2 + weather forecasts, only from 03/2024 | Done |
 | 4 | 2 + Elering grid plan of day d (consumption, production, renewables, solar forecast, balance) | Done |
-| 5 | 2 + updated weather data | in planning |
+| 5 | 2 + updated weather data | Done |
 | 6 | 4 + updated weather data | in planning |
 
 ## Saving results
