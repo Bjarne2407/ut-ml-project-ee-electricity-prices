@@ -43,7 +43,7 @@ Monday meeting.
 | `02_cleaning`                | Miko     | done: existing sources in `data/processed/`                               |
 | `02a_clean_gfs_weather`      | Miko     | done: GFS wind speeds, source interval means and quality flags            |
 | `02b_normalize_24h`          | —        | all ten hourly sources normalized, including GFS                         |
-| `03_feature_sets`            | Valentin | feature sets 1-4 done  |
+| `03_feature_sets`            | Valentin | done: feature sets 1-6                                                     |
 | `04_baseline_and_evaluation` | Miko     | done: naive baseline, three validation folds, shared `evaluate` function   |
 | `05_ridge_lasso`             | Valentin | first version on feature set 1                                             |
 | `06_random_forest`           | Alex     | first version on feature set 1, tuned                                      |
@@ -60,7 +60,7 @@ Monday meeting.
 | 3 | 2 + weather forecasts, only from 03/2024 | Done |
 | 4 | 2 + Elering grid plan of day d (consumption, production, renewables, solar forecast, balance) | Done |
 | 5 | 2 + updated weather data | Done |
-| 6 | 4 + updated weather data | in planning |
+| 6 | 4 + updated weather data | Done |
 
 ## Saving results
 

@@ -17,7 +17,7 @@ Proposal for the plan, to agree at the meeting.
 | Member   | Planned                                                                                                     | Done |
 | -------- | ----------------------------------------------------------------------------------------------------------- | ---- |
 | Miko     | weather forecasts for 2021–2026 (requirements below); shared test-run function                              |      |
-| Valentin | set 4 = 2 + grid data; set 5 = 2 + new weather data; set 6 = 4 + new weather data                           |      |
+| Valentin | set 4 = 2 + grid data; set 5 = 2 + new weather data; set 6 = 4 + new weather data                           | Done |
 | Alex     | improve RF and GB, polish notebooks, run them on the new sets                                               |      |
 | Bjarne   | improve kNN and MLP, polish notebooks, run them on the new sets                                             |      |
 
