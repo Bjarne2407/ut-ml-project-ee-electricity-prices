@@ -43,9 +43,9 @@ Monday meeting.
 | `02_cleaning`                | Miko     | done: existing sources in `data/processed/`                               |
 | `02a_clean_gfs_weather`      | Miko     | done: GFS wind speeds, source interval means and quality flags            |
 | `02b_normalize_24h`          | —        | all ten hourly sources normalized, including GFS                         |
-| `03_feature_sets`            | Valentin | done: feature sets 1-6                                                     |
+| `03_feature_sets`            | Valentin | done: feature sets 1-8                                                     |
 | `04_baseline_and_evaluation` | Miko     | done: naive baseline, three validation folds, shared `evaluate` function   |
-| `05_ridge_lasso`             | Valentin | first version on feature set 1                                             |
+| `05_ridge_lasso`             | Valentin | done: feature set 1-7                                           |
 | `06_random_forest`           | Alex     | first version on feature set 1, tuned                                      |
 | `07_gradient_boosting`       | Alex     | first version on feature set 1, tuned                                      |
 | `08_knn`                     | Bjarne   | first version on feature set 1                                             |
@@ -61,6 +61,8 @@ Monday meeting.
 | 4 | 2 + Elering grid plan of day d (consumption, production, renewables, solar forecast, balance) | Done |
 | 5 | 2 + updated weather data | Done |
 | 6 | 4 + updated weather data | Done |
+| 7_xx | L1 regularised feature sets, xx stands for the amount of features | Done |
+| 8 | 4 + statistics of the last week estonian prices (min, max, mean, std per day and week) | Done |
 
 ## Saving results
 
