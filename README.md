@@ -45,11 +45,11 @@ Monday meeting.
 | `02b_normalize_24h`          | —        | all ten hourly sources normalized, including GFS                         |
 | `03_feature_sets`            | Valentin | done: feature sets 1-9                                                     |
 | `04_baseline_and_evaluation` | Miko     | done: naive baseline, three validation folds, shared `evaluate` function   |
-| `05_ridge_lasso`             | Valentin | done: feature set 1-7                                           |
-| `06_random_forest`           | Alex     | first version on feature set 1, tuned                                      |
-| `07_gradient_boosting`       | Alex     | first version on feature set 1, tuned                                      |
-| `08_knn`                     | Bjarne   | first version on feature set 1                                             |
-| `09_neural_network`          | Bjarne   | first version on feature set 1                                             |
+| `05_ridge_lasso`             | Valentin | done: feature sets 1, 2, 4–9                                               |
+| `06_random_forest`           | Alex     | tuned, feature sets 1, 2, 4–6                                              |
+| `07_gradient_boosting`       | Alex     | tuned, feature sets 1, 2, 4–6                                              |
+| `08_knn`                     | Bjarne   | done: feature sets 1, 2, 4–9; test run on set 9                            |
+| `09_neural_network`          | Bjarne   | done: feature sets 1, 2, 4–9; test run on set 6                            |
 
 ## Feature Sets
 
@@ -92,6 +92,16 @@ validation folds (2023, 2024, 2025) and the same rows.
   files.
 - **Test results are separate.** The single final run on the 2026 test data
   goes to `results/test/`. Until then, nothing in `results/` touches 2026.
+- **Test run rules.** Every notebook runs its own test in a last cell (copy
+  it from `08_knn`), there is no shared test function:
+  - choose one setup per model on validation (mean over the three folds)
+    before touching the test, then run it once
+  - train on all train rows (2021–2025)
+  - score only on the 278 test days that exist in every feature set
+    (31.12.2025 – 08.10.2026, sets 5, 6, 7 and 9 end earlier than the rest)
+  - the baseline on these days must come out at 51.32
+  - save `results/test/<notebook>_set<N>.csv` with the rows baseline and
+    the model, same columns as the validation files, `fold` = `test`
 
 ## Data
 
