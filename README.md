@@ -49,7 +49,7 @@ Monday meeting.
 | `06_random_forest`           | Alex     | tuned, feature sets 1, 2, 4–6                                              |
 | `07_gradient_boosting`       | Alex     | tuned, feature sets 1, 2, 4–6                                              |
 | `08_knn`                     | Bjarne   | done: feature sets 1, 2, 4–9; test run on set 9                            |
-| `09_neural_network`          | Bjarne   | done: feature sets 1, 2, 4–9; test run on set 6                            |
+| `09_neural_network`          | Bjarne   | done: feature sets 1, 2, 4–9; test run on set 9                            |
 
 ## Feature Sets
 

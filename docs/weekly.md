@@ -26,7 +26,8 @@ What happened:
 
 Decisions (13.12):
 
-- One test setup per model, chosen on the mean over the three folds:
+- One test setup per model, chosen on the mean over the three folds
+  (MLP: on fold 2025, see below):
 
 | Model             | Setup                       | Feature set | Validation MAE (3 folds)                    |
 | ----------------- | --------------------------- | ----------- | ------------------------------------------- |
@@ -34,17 +35,18 @@ Decisions (13.12):
 | Random forest     | Alex chooses after sets 7–9 |             | best so far 41.04 (set 5)                   |
 | Gradient boosting | Alex chooses after sets 7–9 |             | best so far 36.17 (set 6)                   |
 | kNN               | distance, k=10              | 9           | 37.84                                       |
-| MLP               | 128 units, dropout 0.2      | 6           | 37.26                                       |
+| MLP               | 128 units, dropout 0.2      | 9           | 40.14 (fold 2025: 38.60)                    |
 
-The MLP uses set 6, not 7_107 (36.70): on fold 2025 both score the same,
-and the 7_xx features were selected on 2021–2024, which includes the
-validation years of folds 2023 and 2024.
+The MLP uses set 9. It has the best result on fold 2025 (38.60, set 6:
+39.61), and 2026 is closer to 2025 than to the earlier years. The 7_xx
+sets are out because their features were selected on 2021–2024, which
+includes the validation years of folds 2023 and 2024.
 
 | Member   | Planned                                                                                   | Done |
 | -------- | ----------------------------------------------------------------------------------------- | ---- |
 | Valentin | test run ridge/lasso; README row                                                          |      |
 | Alex     | RF and GB on sets 7_xx, 8, 9 (baseline from set 1); choose setups; test runs; README rows |      |
-| Bjarne   | test runs kNN (set 9) and MLP (set 6)                                                     |      |
+| Bjarne   | test runs kNN (set 9) and MLP (set 9)                                                     | Done |
 
 Timeline:
 
