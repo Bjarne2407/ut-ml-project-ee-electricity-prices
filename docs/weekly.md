@@ -31,7 +31,8 @@ Decisions (13.12):
 
 | Model             | Setup                       | Feature set | Validation MAE (3 folds)                    |
 | ----------------- | --------------------------- | ----------- | ------------------------------------------- |
-| Ridge/lasso       | Valentin chooses            |             | best so far 35.31 (ridge, alpha 700, set 9) |
+| Ridge             | alpha=700                   | 9           | 35.31                                       |
+| Lasso             | alpha=3                     | 9           | 35.67                                       |
 | Random forest     | max features 1.0, leaf 5    | 9           | 40.79                                       |
 | Gradient boosting | lr 0.05, 7 leaves           | 9           | 35.98                                       |
 | kNN               | distance, k=10              | 9           | 37.84                                       |
@@ -44,7 +45,7 @@ includes the validation years of folds 2023 and 2024.
 
 | Member   | Planned                                                                                   | Done |
 | -------- | ----------------------------------------------------------------------------------------- | ---- |
-| Valentin | test run ridge/lasso; README row                                                          |      |
+| Valentin | test run ridge/lasso; README row                                                          | Done |
 | Alex     | RF and GB on sets 7_xx, 8, 9 (baseline from set 1); choose setups; test runs; README rows | Done |
 | Bjarne   | test runs kNN (set 9) and MLP (set 9)                                                     | Done |
 

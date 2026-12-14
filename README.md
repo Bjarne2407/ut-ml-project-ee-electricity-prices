@@ -45,7 +45,7 @@ Monday meeting.
 | `02b_normalize_24h`          | —        | all ten hourly sources normalized, including GFS                         |
 | `03_feature_sets`            | Valentin | done: feature sets 1-9                                                     |
 | `04_baseline_and_evaluation` | Miko     | done: naive baseline, three validation folds, shared `evaluate` function   |
-| `05_ridge_lasso`             | Valentin | done: feature sets 1, 2, 4–9                                               |
+| `05_ridge_lasso`             | Valentin | done: feature sets 1, 2, 4–9; test run on set 9                            |
 | `06_random_forest`           | Alex     | done: feature sets 1, 2, 4–9; test run on set 9                            |
 | `07_gradient_boosting`       | Alex     | done: feature sets 1, 2, 4–9; test run on set 9                            |
 | `08_knn`                     | Bjarne   | done: feature sets 1, 2, 4–9; test run on set 9                            |

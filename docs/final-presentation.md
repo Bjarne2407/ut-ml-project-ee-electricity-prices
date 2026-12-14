@@ -41,7 +41,8 @@ Test period: the 278 days that exist in every feature set. MAE in €/MWh.
 | Baseline          | repeat last known day  |     | 44.84 | 53.40 | 55.72 | 51.32 | every test file                           |
 | kNN               | distance, k=10         | 9   | 37.57 | 43.43 | 44.25 | 41.75 | `results/test/08_knn_set9.csv`            |
 | MLP               | 128 units, dropout 0.2 | 9   | 34.49 | 40.58 | 41.92 | 39.00 | `results/test/09_neural_network_set9.csv` |
-| Ridge/lasso       |                        |     |       |       |       |       | missing                                   |
+| Ridge             | alpha 700              | 9   | 35.30 | 40.28 | 42.17 | 39.25 | `results/test/05_ridge_set9.csv`          |
+| Lasso             | alpha 3                | 9   | 34.34 | 38.77 | 40.56 | 37.89 | `results/test/05_lasso_set9.csv`          |
 | Random forest     | max features 1.0, leaf 5 | 9 | 36.99 | 42.60 | 44.12 | 41.24 | `results/test/06_random_forest_set9.csv` |
 | Gradient boosting | lr 0.05, 7 leaves      | 9   | 32.56 | 38.13 | 38.97 | 36.55 | `results/test/07_gradient_boosting_set9.csv` |
 
