@@ -46,8 +46,8 @@ Monday meeting.
 | `03_feature_sets`            | Valentin | done: feature sets 1-9                                                     |
 | `04_baseline_and_evaluation` | Miko     | done: naive baseline, three validation folds, shared `evaluate` function   |
 | `05_ridge_lasso`             | Valentin | done: feature sets 1, 2, 4–9                                               |
-| `06_random_forest`           | Alex     | tuned, feature sets 1, 2, 4–6                                              |
-| `07_gradient_boosting`       | Alex     | tuned, feature sets 1, 2, 4–6                                              |
+| `06_random_forest`           | Alex     | done: feature sets 1, 2, 4–9; test run on set 9                            |
+| `07_gradient_boosting`       | Alex     | done: feature sets 1, 2, 4–9; test run on set 9                            |
 | `08_knn`                     | Bjarne   | done: feature sets 1, 2, 4–9; test run on set 9                            |
 | `09_neural_network`          | Bjarne   | done: feature sets 1, 2, 4–9; test run on set 9                            |
 
