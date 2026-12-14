@@ -99,11 +99,30 @@ Approach and methods: data in short, the feature sets and how they grew,
 validation on three folds and the test run on 2026. The models and the
 baseline are already introduced in part 1.
 
--
+## Slide 1: Feature sets (0:50)
+ - "All our data is public: day-ahead prices for Estonia and its neighbours, Elering's grid plan, weather forecasts and holidays."
+ - "One rule for every feature: it may only use what's known at 12:00 the day before."
+ - Point at the table: "Each set builds on an earlier one. Set 1 has the 24 prices of the last known day, plus weekday and holiday flags."
+ - "Adding Finland, Latvia and Lithuania already helped, because the markets are coupled. The grid plan in set 4 helped clearly."
+ - "The price history of the last week in set 8 barely changed anything on average."
+ - "Weather was our blocker last time. With a longer forecast archive we could add it back to 2021. Raw forecasts on top of the grid data didn't help, but aggregated into a few regional values in set 9 they did. That took ridge from about 36.6 to 35.3."
+ - [CUT FIRST, 0:12] "We also tried lasso as a feature selector. Set 7 keeps only the features lasso picked from set 6. It looked good, but the selection had seen our validation years, so those scores were too optimistic and we left it out."
+ - "So all models use set 9."
+
+## Slide 2: Validation and test (0:20)
+ - Point at 2023–2025: "To compare fairly, we validate on three folds. Each year from 2023 to 2025 is predicted by a model trained only on the years before it."
+ - "Every model picks one setup on the average over these three folds."
+ - Point at 2026: "Only then do we train on 2021 to 2025 and test once on 2026."
+ - Lead into part 3: "Alex now shows you how that went."
 
 If asked:
 
--
+ - **Why not the lasso sets?** The selection was fitted on 2021–2024, which includes the validation years of folds 2023 and 2024. The clean way would be to select inside each fold. The lasso model on set 9 does that anyway.
+ - **What happened to set 3?** Its weather forecasts only went back to March 2024, so too few rows. The GFS archive replaced it.
+ - **How is the weather leak-free?** We only use forecast runs issued before 12:00 on the day before. (Confirm the exact run with Miko.)
+ - **Did more features always help?** No. Set 8 barely beat set 4, and raw weather on top of the grid data made ridge worse.
+ - **Why such a large alpha (700)?** Many strongly correlated features, for example 24 hourly prices for four countries.
+ - **Why is 2026 not a full year?** The test period is 31.12.2025 to 08.10.2026, the 278 days that exist in every feature set
 
 ---
 
