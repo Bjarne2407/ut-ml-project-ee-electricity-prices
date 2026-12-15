@@ -131,11 +131,6 @@ If asked:
 Results on 2026: one visualisation comparing all models against the
 baseline.
 
-Slide idea: horizontal bars of the test MAE per model, sorted best to worst,
-with the baseline (51.3) as a dashed line and the % better than baseline at
-the end of each bar. Small inset or second panel: MAE for day 1, 2 and 3,
-baseline vs gradient boosting, to show that the error grows more slowly.
-
 ## Slide: Results on 2026 (0:55, 0:47 without the cut line)
 
 - "This is the test on 2026: 278 days that no model saw while we built it."
