@@ -4,8 +4,6 @@ Intermediate presentation, Tue 17.11, Dima's Tuesday slot.
 
 **Team:** Alexandru Savu, Miko Fraikin, Valentin Huth, Bjarne Lass.
 
-Slides: https://docs.google.com/presentation/d/1SlHFqIgRuQ_UNTZOC2q_Js8oCAVRewI7gJZ1PsX9iYY/edit?usp=sharing
-
 ## Plan
 
 Agreed 11.11. 5 minutes, all four of us present and answer questions
@@ -154,20 +152,20 @@ If asked:
 
 ## Models so far (0:30)
 
-- “On the data so far we have run five models: ridge and lasso, k-nearest neighbours, random forest and gradient boosting, as well as a neural network with two hidden layers.”
-- “We ran them on the first feature set and compared results with the baseline.”
-- “Data points from 2026 were labeled in the feature sets to make sure we don’t leak test data when running our models. We will only be doing our final run on this data.”
+- "On the data so far we have run five models: ridge and lasso, k-nearest neighbours, random forest and gradient boosting, as well as a neural network with two hidden layers."
+- "We ran them on the first feature set and compared results with the baseline."
+- "Data points from 2026 were labeled in the feature sets to make sure we don't leak test data when running our models. We will only be doing our final run on this data."
 
 ## Next steps before the final presentation (0:40)
 
-| Next step                                   | Owner        | Target date  |
-| ------------------------------------------- | ------------ | ------------ |
-| Run and improve the models on feature set 2 | Alex, Bjarne | [Date]       |
-| Feature set 3 with weather data             | Valentin     | [Date]       |
-| Longer weather history                      | Miko         | [Date]       |
-| All models on the shared evaluation         | everyone     | [Date]       |
-| Final run on the test data                  | everyone     | before 15.12 |
+| Next step                                   | Owner        |
+| ------------------------------------------- | ------------ |
+| Run and improve the models on feature set 2 | Alex, Bjarne |
+| Feature set 3 with weather data             | Valentin     |
+| Longer weather history                      | Miko         |
+| All models on the shared evaluation         | everyone     |
+| Final run on the test data, before 15.12    | everyone     |
 
-- “Going forward, using new feature sets, we want to determine which features are most useful, find the model that holds up best throughout the three days, and see if we can predict 2026 data well enough for the models to be useful.” 
-- “If we have enough time left until our December 15th presentation, we will also combine models and try to estimate how much money someone can save by charging an electric car on the cheapest day of the three-day window.”
+- "Going forward, using new feature sets, we want to determine which features are most useful, find the model that holds up best throughout the three days, and see if we can predict 2026 data well enough for the models to be useful."
+- "If we have enough time left until our December 15th presentation, we will also combine models and try to estimate how much money someone can save by charging an electric car on the cheapest day of the three-day window."
 - Final presentation on Tue 15.12.
