@@ -131,7 +131,7 @@ If asked:
 Results on 2026: one visualisation comparing all models against the
 baseline.
 
-## Slide: Results on 2026 (0:55, 0:47 without the cut line)
+## Slide: Results on 2026 (0:55)
 
 - "This is the test on 2026: 278 days that no model saw while we built it."
 - Point at the dashed line: "The baseline is off by 51 euros per megawatt
