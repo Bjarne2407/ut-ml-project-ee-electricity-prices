@@ -131,11 +131,57 @@ If asked:
 Results on 2026: one visualisation comparing all models against the
 baseline.
 
--
+Slide idea: horizontal bars of the test MAE per model, sorted best to worst,
+with the baseline (51.3) as a dashed line and the % better than baseline at
+the end of each bar. Small inset or second panel: MAE for day 1, 2 and 3,
+baseline vs gradient boosting, to show that the error grows more slowly.
+
+## Slide: Results on 2026 (0:55, 0:47 without the cut line)
+
+- "This is the test on 2026: 278 days that no model saw while we built it."
+- Point at the dashed line: "The baseline is off by 51 euros per megawatt
+  hour on average."
+- Point at the bars: "Every model beats it. Gradient boosting is best with
+  36.6, almost 30 % better. Lasso, the neural network and ridge follow at 38
+  to 39, random forest and kNN at about 41."
+- Point at the day panel: "Errors grow from day 1 to day 3, but much more
+  slowly than the baseline's. On day 3, gradient boosting is 17 euros closer."
+- "Why boosting? Small trees in a row, each fixing the errors of the ones
+  before. And it's trained on absolute error, the measure we report."
+- [CUT FIRST, 0:08] "The random forest averages independent trees. Very
+  stable, but it stayed behind."
+
+## Validation vs test (0:15)
+
+- "Gradient boosting held up: 36.0 in validation, 36.6 on the test. Ridge,
+  best in validation, fell to fourth."
+- Lead into part 4: "Miko now tells you whether that's what we expected."
 
 If asked:
 
--
+- **Is boosting really better than lasso?** On this test yes, on all three
+  days, but only by 1.3 €/MWh on one test period, with no significance
+  test. "Best on 2026, lasso close."
+- **Why did ridge drop from first to fourth?** In validation the top three
+  were within 0.7 €, so noise. The tree models moved least (boosting +0.6,
+  forest +0.5), so no visible overfitting.
+- **Bagging vs boosting?** Forest: parallel, each tree on a bootstrap
+  sample, predictions averaged. Boosting: sequential, each tree fits what
+  the earlier ones left over, predictions added. With absolute error it
+  only fits the sign of that error, so single spikes can't pull it far.
+- **Isn't your forest just bagging?** Yes. With all features at each split
+  there's no random feature choice. It was best on validation (40.8 vs
+  41.0 with 60 %), and it's scikit-learn's default for regression.
+- **Why is the forest worse?** One forest predicts all 72 hours at once,
+  while boosting trains 72 separate models, and the forest can only split
+  on squared error. Its trees probably also make the same mistakes on
+  spikes, so averaging helps less.
+- **What does the model use?** Permutation importance: weekday first (from
+  a Thursday or Friday the forecast reaches the weekend), then the last
+  price of the day, wind at Pärnu and the solar forecast.
+- **Why not combine the models?** No time. Stacking could be fitted on the
+  three time-ordered folds, but it's slower, less interpretable and could
+  overfit with only three years. Not tested.
 
 ---
 
